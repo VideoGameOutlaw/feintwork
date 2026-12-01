@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160.00 510.00" width="1160.00" height="510.00" font-family="Georgia, serif">
+<rect width="100%" height="100%" fill="#f3ead7"/>
+<text x="16.00" y="24.00" font-size="16.00" fill="#2b2118" text-anchor="start">Kuhn</text>
+<path d="M116.50 210.00 Q206.50 226.00 296.50 210.00" fill="none" stroke="#8a2b1c" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M67.00 290.00 Q517.00 306.00 967.00 290.00" fill="none" stroke="#23476b" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M94.00 370.00 Q184.00 386.00 274.00 370.00" fill="none" stroke="#8a2b1c" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M166.00 290.00 Q616.00 306.00 1066.00 290.00" fill="none" stroke="#23476b" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M247.00 290.00 Q427.00 306.00 607.00 290.00" fill="none" stroke="#23476b" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M346.00 290.00 Q526.00 306.00 706.00 290.00" fill="none" stroke="#23476b" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M476.50 210.00 Q566.50 226.00 656.50 210.00" fill="none" stroke="#8a2b1c" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M427.00 290.00 Q607.00 306.00 787.00 290.00" fill="none" stroke="#23476b" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M454.00 370.00 Q544.00 386.00 634.00 370.00" fill="none" stroke="#8a2b1c" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M526.00 290.00 Q706.00 306.00 886.00 290.00" fill="none" stroke="#23476b" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M836.50 210.00 Q926.50 226.00 1016.50 210.00" fill="none" stroke="#8a2b1c" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M814.00 370.00 Q904.00 386.00 994.00 370.00" fill="none" stroke="#8a2b1c" stroke-dasharray="3 3" opacity="0.5"/>
+<line x1="566.50" y1="50.00" x2="206.50" y2="130.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="411.30" y="86.60" font-size="10.00" fill="#2b2118" text-anchor="end">1</text>
+<line x1="566.50" y1="50.00" x2="566.50" y2="130.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="570.50" y="102.60" font-size="10.00" fill="#2b2118" text-anchor="start">2</text>
+<line x1="566.50" y1="50.00" x2="926.50" y2="130.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="721.70" y="86.60" font-size="10.00" fill="#2b2118" text-anchor="start">3</text>
+<circle cx="566.50" cy="50.00" r="4.00" fill="#f3ead7" stroke="#2b2118"/>
+<line x1="206.50" y1="130.00" x2="116.50" y2="210.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="164.70" y="166.60" font-size="10.00" fill="#2b2118" text-anchor="end">2</text>
+<line x1="206.50" y1="130.00" x2="296.50" y2="210.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="266.30" y="182.60" font-size="10.00" fill="#2b2118" text-anchor="start">3</text>
+<circle cx="206.50" cy="130.00" r="4.00" fill="#f3ead7" stroke="#2b2118"/>
+<line x1="116.50" y1="210.00" x2="67.00" y2="290.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="91.71" y="246.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="116.50" y1="210.00" x2="166.00" y2="290.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="151.19" y="262.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="116.50" cy="210.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<line x1="67.00" y1="290.00" x2="40.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="51.66" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="67.00" y1="290.00" x2="94.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="87.74" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="67.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="40.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<line x1="94.00" y1="370.00" x2="76.00" y2="450.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="82.44" y="406.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="94.00" y1="370.00" x2="112.00" y2="450.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="109.16" y="422.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="94.00" cy="370.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<text x="76.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<text x="112.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-2</text>
+<line x1="166.00" y1="290.00" x2="148.00" y2="370.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="154.44" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="166.00" y1="290.00" x2="184.00" y2="370.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="181.16" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="166.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="148.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<text x="184.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-2</text>
+<line x1="296.50" y1="210.00" x2="247.00" y2="290.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="271.71" y="246.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="296.50" y1="210.00" x2="346.00" y2="290.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="331.19" y="262.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="296.50" cy="210.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<line x1="247.00" y1="290.00" x2="220.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="231.66" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="247.00" y1="290.00" x2="274.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="267.74" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="247.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="220.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<line x1="274.00" y1="370.00" x2="256.00" y2="450.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="262.44" y="406.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="274.00" y1="370.00" x2="292.00" y2="450.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="289.16" y="422.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="274.00" cy="370.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<text x="256.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<text x="292.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-2</text>
+<line x1="346.00" y1="290.00" x2="328.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="334.44" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="346.00" y1="290.00" x2="364.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="361.16" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="346.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="328.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<text x="364.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-2</text>
+<line x1="566.50" y1="130.00" x2="476.50" y2="210.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="524.70" y="166.60" font-size="10.00" fill="#2b2118" text-anchor="end">1</text>
+<line x1="566.50" y1="130.00" x2="656.50" y2="210.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="626.30" y="182.60" font-size="10.00" fill="#2b2118" text-anchor="start">3</text>
+<circle cx="566.50" cy="130.00" r="4.00" fill="#f3ead7" stroke="#2b2118"/>
+<line x1="476.50" y1="210.00" x2="427.00" y2="290.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="451.71" y="246.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="476.50" y1="210.00" x2="526.00" y2="290.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="511.19" y="262.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="476.50" cy="210.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<line x1="427.00" y1="290.00" x2="400.00" y2="370.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="411.66" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="427.00" y1="290.00" x2="454.00" y2="370.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="447.74" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="427.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="400.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<line x1="454.00" y1="370.00" x2="436.00" y2="450.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="442.44" y="406.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="454.00" y1="370.00" x2="472.00" y2="450.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="469.16" y="422.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="454.00" cy="370.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<text x="436.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<text x="472.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">2</text>
+<line x1="526.00" y1="290.00" x2="508.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="514.44" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="526.00" y1="290.00" x2="544.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="541.16" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="526.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="508.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<text x="544.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">2</text>
+<line x1="656.50" y1="210.00" x2="607.00" y2="290.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="631.71" y="246.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="656.50" y1="210.00" x2="706.00" y2="290.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="691.19" y="262.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="656.50" cy="210.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<line x1="607.00" y1="290.00" x2="580.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="591.66" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="607.00" y1="290.00" x2="634.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="627.74" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="607.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="580.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<line x1="634.00" y1="370.00" x2="616.00" y2="450.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="622.44" y="406.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="634.00" y1="370.00" x2="652.00" y2="450.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="649.16" y="422.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="634.00" cy="370.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<text x="616.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<text x="652.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-2</text>
+<line x1="706.00" y1="290.00" x2="688.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="694.44" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="706.00" y1="290.00" x2="724.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="721.16" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="706.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="688.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<text x="724.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-2</text>
+<line x1="926.50" y1="130.00" x2="836.50" y2="210.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="884.70" y="166.60" font-size="10.00" fill="#2b2118" text-anchor="end">1</text>
+<line x1="926.50" y1="130.00" x2="1016.50" y2="210.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="986.30" y="182.60" font-size="10.00" fill="#2b2118" text-anchor="start">2</text>
+<circle cx="926.50" cy="130.00" r="4.00" fill="#f3ead7" stroke="#2b2118"/>
+<line x1="836.50" y1="210.00" x2="787.00" y2="290.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="811.71" y="246.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="836.50" y1="210.00" x2="886.00" y2="290.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="871.19" y="262.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="836.50" cy="210.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<line x1="787.00" y1="290.00" x2="760.00" y2="370.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="771.66" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="787.00" y1="290.00" x2="814.00" y2="370.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="807.74" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="787.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="760.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<line x1="814.00" y1="370.00" x2="796.00" y2="450.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="802.44" y="406.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="814.00" y1="370.00" x2="832.00" y2="450.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="829.16" y="422.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="814.00" cy="370.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<text x="796.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<text x="832.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">2</text>
+<line x1="886.00" y1="290.00" x2="868.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="874.44" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="886.00" y1="290.00" x2="904.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="901.16" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="886.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="868.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<text x="904.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">2</text>
+<line x1="1016.50" y1="210.00" x2="967.00" y2="290.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="991.71" y="246.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="1016.50" y1="210.00" x2="1066.00" y2="290.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="1051.19" y="262.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="1016.50" cy="210.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<line x1="967.00" y1="290.00" x2="940.00" y2="370.00" stroke="#2b2118" stroke-width="3.00"/>
+<text x="951.66" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">check</text>
+<line x1="967.00" y1="290.00" x2="994.00" y2="370.00" stroke="#2b2118" stroke-width="0.40"/>
+<text x="987.74" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">raise</text>
+<circle cx="967.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="940.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<line x1="994.00" y1="370.00" x2="976.00" y2="450.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="982.44" y="406.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="994.00" y1="370.00" x2="1012.00" y2="450.00" stroke="#2b2118" stroke-width="1.70"/>
+<text x="1009.16" y="422.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="994.00" cy="370.00" r="5.50" fill="#8a2b1c" stroke="#2b2118"/>
+<text x="976.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">-1</text>
+<text x="1012.00" y="464.00" font-size="9.00" fill="#2b2118" text-anchor="middle">2</text>
+<line x1="1066.00" y1="290.00" x2="1048.00" y2="370.00" stroke="#2b2118" stroke-width="2.13"/>
+<text x="1054.44" y="326.60" font-size="10.00" fill="#2b2118" text-anchor="end">fold</text>
+<line x1="1066.00" y1="290.00" x2="1084.00" y2="370.00" stroke="#2b2118" stroke-width="1.27"/>
+<text x="1081.16" y="342.60" font-size="10.00" fill="#2b2118" text-anchor="start">call</text>
+<circle cx="1066.00" cy="290.00" r="5.50" fill="#23476b" stroke="#2b2118"/>
+<text x="1048.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">1</text>
+<text x="1084.00" y="384.00" font-size="9.00" fill="#2b2118" text-anchor="middle">2</text>
+</svg>

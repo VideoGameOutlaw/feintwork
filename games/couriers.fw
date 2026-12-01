@@ -1,0 +1,15 @@
+# Couriers, an original three-player congestion game. Each courier takes the
+# short or the long road without seeing the others; a road slows with traffic.
+game "Couriers" for Ana, Bo, Cy;
+param short = 1;
+param long = 2;
+
+together {
+  let a = choose Ana from [:short, :long];
+  let b = choose Bo from [:short, :long];
+  let c = choose Cy from [:short, :long];
+}
+let n = count([a, b, c], :short);
+let s = short * n;
+let l = long + (3 - n - 1) / 2;
+end if a == :short then -s else -l, if b == :short then -s else -l, if c == :short then -s else -l;

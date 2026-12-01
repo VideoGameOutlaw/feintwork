@@ -1,0 +1,13 @@
+# A signalling game (beer-quiche structure). The sender is strong nine times
+# in ten; the receiver sees the signal only. Not zero-sum.
+game "Signals" for Sender, Receiver;
+param strong = 9/10;
+
+let type = draw from [:strong, :weak] weights [strong, 1 - strong];
+show type to Sender;
+let sig = choose Sender from [:beer, :quiche];
+let act = choose Receiver from [:duel, :defer];
+let s = 0;
+if (type == :strong and sig == :beer) or (type == :weak and sig == :quiche) { s = 1; }
+if act == :defer { s = s + 2; }
+end s, if (act == :duel) == (type == :weak) then 1 else 0;

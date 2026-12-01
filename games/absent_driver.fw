@@ -1,0 +1,7 @@
+# The absent-minded driver: both junctions look the same, so the game does not
+# have perfect recall. Solvers that need it must refuse this file.
+game "Absent-minded driver" for Driver;
+let first = choose Driver from [:exit, :go] knowing :junction;
+if first == :exit { end 0; }
+let second = choose Driver from [:exit, :go] knowing :junction;
+end if second == :exit then 4 else 1;

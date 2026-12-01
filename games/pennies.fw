@@ -1,0 +1,8 @@
+# Matching pennies: Even scores on a match, Odd on a mismatch.
+game "Matching pennies" for Even, Odd;
+together {
+  let a = choose Even from [:heads, :tails];
+  let b = choose Odd from [:heads, :tails];
+}
+if a == b { end 1, -1; }
+end -1, 1;

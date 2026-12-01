@@ -1,0 +1,58 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, cxx: g++, flags: "" }
+          - { os: ubuntu-24.04, cxx: clang++, flags: -Werror }
+          - { os: macos-15, cxx: clang++, flags: -Werror }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -B build -DCMAKE_CXX_COMPILER=${{ matrix.cxx }} -DCMAKE_CXX_FLAGS="${{ matrix.flags }}"
+      - run: cmake --build build --parallel 4
+      - run: ctest --test-dir build --output-on-failure
+      - run: build/bench
+  sanitizers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build.py --cxx clang++ --san --opt=-O1 --out build-san
+      - run: for t in lang normal extensive search cgt social; do build-san/test_$t 15 || exit 1; done
+      - run: python3 tests/oracle.py build-san/feintwork 5
+  planted-bugs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/mutants.py
+  page:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python3 tools/build.py --lenient feintwork
+      - name: bundled game trees are current
+        run: |
+          python3 tools/gen_web.py build/feintwork
+          git diff --exit-code web/src/data
+      - working-directory: web
+        run: |
+          npm ci
+          npm run build
+          npm test
+          npx playwright install --with-deps chromium
+          npm run e2e

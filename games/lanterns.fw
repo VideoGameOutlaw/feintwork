@@ -1,0 +1,18 @@
+# Lanterns, an original hidden-position game. A Keeper hides one lit lantern in
+# one of three alcoves. The Seeker hears a draught from a random other alcove,
+# then searches. After the first wrong search the Keeper, who has seen it, may
+# carry the lantern one alcove along (modulo 3), and the Seeker searches again.
+game "Lanterns" for Keeper, Seeker;
+param alcoves = 3;
+
+let spots = 0..(alcoves - 1);
+let at = choose Keeper from spots secretly;
+let draught = draw from [s for s in spots if s != at];
+show draught;
+let first = choose Seeker from spots;
+if first == at { end -2, 2; }
+show :dark;
+let carry = choose Keeper from [:stay, :carry] secretly;
+if carry == :carry { at = (at + 1) % alcoves; }
+let second = choose Seeker from spots;
+end if second == at then -1 else 1, if second == at then 1 else -1;

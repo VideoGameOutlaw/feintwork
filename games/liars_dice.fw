@@ -1,0 +1,24 @@
+# Liar's dice with one hidden die each. Bids (count, face) must rise; the
+# highest face is wild. Whoever is caught out loses a point.
+game "Liar's dice" for Ana, Bo;
+param faces = 3;
+
+let a = draw from 1..faces;
+show a to Ana;
+let b = draw from 1..faces;
+show b to Bo;
+let bid = 0;                       # bid k means ((k-1) // faces + 1) dice of face (k-1) % faces + 1
+let turn = Ana;
+let called = false;
+while not called {
+  let options = (bid + 1)..(2 * faces);
+  let m = choose turn from (if bid == 0 then options else options ++ [:liar]);
+  if m == :liar { called = true; }
+  else { bid = m; turn = 1 - turn; }
+}
+# `turn` called; the bidder is 1 - turn.
+let need = (bid - 1) // faces + 1;
+let face = (bid - 1) % faces + 1;
+let have = (if a == face or a == faces then 1 else 0) + (if b == face or b == faces then 1 else 0);
+let winner = if have >= need then 1 - turn else turn;
+end if winner == Ana then 1 else -1, if winner == Ana then -1 else 1;

@@ -1,0 +1,25 @@
+# Kuhn's bluffing game on n ranks, in points. Value for Ana is -1/18 at n = 3.
+game "Kuhn" for Ana, Bo;
+param n = 3;
+
+fn showdown(a, b, stake) { return if a > b then stake else -stake; }
+
+let a = draw from 1..n;
+show a to Ana;
+let b = draw from remove(1..n, a);
+show b to Bo;
+let v = 0;
+let m = choose Ana from [:check, :raise];
+if m == :raise {
+  let r = choose Bo from [:fold, :call];
+  v = if r == :fold then 1 else showdown(a, b, 2);
+} else {
+  let r = choose Bo from [:check, :raise];
+  if r == :check {
+    v = showdown(a, b, 1);
+  } else {
+    let q = choose Ana from [:fold, :call];
+    v = if q == :fold then -1 else showdown(a, b, 2);
+  }
+}
+end v, -v;

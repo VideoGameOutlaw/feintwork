@@ -1,0 +1,39 @@
+# Fleuret, an original bluffing game. Each fencer draws a different blade by
+# temper, 1 to `n`. The stronger temper wins a crossing, except that the
+# lightest blade slips past the heaviest. Points only.
+game "Fleuret" for Attack, Defence;
+param n = 4;
+
+fn crossing(a, d, stake, n) {
+  if a == 1 and d == n { return stake; }
+  if d == 1 and a == n { return -stake; }
+  return if a > d then stake else -stake;
+}
+
+let a = draw from 1..n;
+show a to Attack;
+let d = draw from remove(1..n, a);
+show d to Defence;
+
+let v = 0;
+let open = choose Attack from [:wait, :feint, :lunge];
+if open == :wait {
+  let r = choose Defence from [:wait, :press];
+  if r == :wait { v = crossing(a, d, 1, n); }
+  else {
+    let q = choose Attack from [:retire, :parry];
+    v = if q == :retire then -1 else crossing(a, d, 2, n);
+  }
+} else if open == :feint {
+  let r = choose Defence from [:retire, :parry, :counter];
+  if r == :retire { v = 1; }
+  else if r == :parry { v = crossing(a, d, 2, n); }
+  else {
+    let q = choose Attack from [:retire, :hold];
+    v = if q == :retire then -2 else crossing(a, d, 4, n);
+  }
+} else {
+  let r = choose Defence from [:retire, :parry];
+  v = if r == :retire then 1 else crossing(a, d, 3, n);
+}
+end v, -v;

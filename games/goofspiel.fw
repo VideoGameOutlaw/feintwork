@@ -1,0 +1,31 @@
+# Goofspiel with n cards: prizes appear in the order `n, n-1, ...` (order = 0)
+# or at random (order = 1). Bids are revealed after each round; ties split.
+game "Goofspiel" for Ana, Bo;
+param n = 3;
+param order = 1;
+param hidden = 0;   # 1: only the winner of each round is announced
+
+let hand = [1..n, 1..n];
+let prizes = 1..n;
+let score = 0;
+while len(prizes) > 0 {
+  let prize = max(prizes);
+  if order == 1 { prize = draw from prizes; }
+  if order == 1 { show prize; }
+  prizes = remove(prizes, prize);
+  let x = 0;
+  let y = 0;
+  if hidden == 1 {
+    x = choose Ana from hand[0] secretly;
+    y = choose Bo from hand[1] secretly;
+    show if x > y then :Ana else if x < y then :Bo else :tie;
+  } else {
+    together {
+      x = choose Ana from hand[0];
+      y = choose Bo from hand[1];
+    }
+  }
+  hand = [remove(hand[0], x), remove(hand[1], y)];
+  score = score + (if x > y then prize else if x < y then -prize else 0);
+}
+end score, -score;

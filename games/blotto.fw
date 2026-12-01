@@ -1,0 +1,15 @@
+# Colonel Blotto: split `troops` over three fields at the same time; a field
+# goes to the larger force. The score is fields won minus fields lost.
+game "Blotto" for Ana, Bo;
+param troops = 4;
+
+fn cmp(x, y) { return if x > y then 1 else if x < y then -1 else 0; }
+
+let plans = [];
+for i in 0..troops { for j in 0..(troops - i) { plans = append(plans, [i, j, troops - i - j]); } }
+together {
+  let x = choose Ana from plans;
+  let y = choose Bo from plans;
+}
+let v = sum([cmp(x[k], y[k]) for k in 0..2]);
+end v, -v;

@@ -1,0 +1,50 @@
+# A two-round bluffing game in the style of Leduc hold'em: a deck with `copies`
+# of each of `ranks` ranks, one private card each, then one public card. One
+# raise per round. A private card that pairs the public card wins.
+game "Leduc toy" for Ana, Bo;
+param ranks = 2;
+param copies = 2;
+
+fn strength(card, public, ranks) { return if card == public then ranks + card else card; }
+
+let deck = [x for x in [1 + (i // copies) for i in 0..(ranks * copies - 1)]];
+let a = draw from deck;
+show a to Ana;
+deck = remove(deck, a);
+let b = draw from deck;
+show b to Bo;
+deck = remove(deck, b);
+let stake = [1, 1];
+let folded = -1;
+let public = 0;
+for round in 1..2 {
+  if folded < 0 {
+    if round == 2 {
+      public = draw from deck;
+      show public;
+    }
+    let size = 2 * round;
+    let m = choose Ana from [:check, :raise];
+    if m == :raise {
+      stake = set(stake, 0, stake[0] + size);
+      let r = choose Bo from [:fold, :call];
+      if r == :fold { folded = Bo; } else { stake = set(stake, 1, stake[1] + size); }
+    } else {
+      let r = choose Bo from [:check, :raise];
+      if r == :raise {
+        stake = set(stake, 1, stake[1] + size);
+        let q = choose Ana from [:fold, :call];
+        if q == :fold { folded = Ana; } else { stake = set(stake, 0, stake[0] + size); }
+      }
+    }
+  }
+}
+let v = 0;
+if folded == Ana { v = -stake[0]; }
+else if folded == Bo { v = stake[1]; }
+else {
+  let sa = strength(a, public, ranks);
+  let sb = strength(b, public, ranks);
+  v = if sa > sb then stake[1] else if sa < sb then -stake[0] else 0;
+}
+end v, -v;

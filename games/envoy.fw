@@ -1,0 +1,16 @@
+# Envoy, an original three-player game with hidden information. An Envoy knows
+# which of two Guards holds the key and says one name, truthfully or not. The
+# Guards then choose together whether to open or stay shut.
+game "Envoy" for Envoy, North, South;
+
+let key = draw from [:north, :south];
+show key to Envoy;
+let word = choose Envoy from [:north, :south];
+together {
+  let n = choose North from [:open, :shut];
+  let s = choose South from [:open, :shut];
+}
+let hit = (key == :north and n == :open) or (key == :south and s == :open);
+let stray = (key == :north and s == :open) or (key == :south and n == :open);
+let e = (if hit then 2 else 0) - (if stray then 1 else 0);
+end e, if n == :shut then 0 else if key == :north then 1 else -1, if s == :shut then 0 else if key == :south then 1 else -1;
